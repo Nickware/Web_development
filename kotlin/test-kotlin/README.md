@@ -1,5 +1,7 @@
 # Sistema de Gestión de Estudiantes en Kotlin
 
+> Tipo: ejemplo de código Kotlin ejecutable desde un IDE. No contiene un build Gradle.
+
 Este es un ejemplo educativo de un sistema sencillo para gestionar estudiantes, realizado en el lenguaje Kotlin y pensado para ser probado en IntelliJ IDEA 2025.1.2. El proyecto muestra cómo trabajar con clases de datos, colecciones, funciones de extensión, manejo seguro de valores nulos y otras características modernas del lenguaje.
 
 ## Características
