@@ -1,5 +1,8 @@
 # Diseño para migrar una simulación de *Open Source Physics* (OSP) a Android, usando **Jetpack Compose** 
 
+> Tipo: propuesta de arquitectura. Esta carpeta contiene documentación; todavía no incluye
+> la aplicación Android descrita.
+
 A continuación se propone un plan para migrar una simulación de *Open Source Physics* (OSP) a Android, usando **Jetpack Compose** (**JetBrains**) y el ecosistema **Jetpack** de Android, con enfoque en **evaluación pedagógica, pruebas técnicas y lanzamiento real**.
 
 ## Objetivo
