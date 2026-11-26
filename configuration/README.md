@@ -1,5 +1,8 @@
 # Ecosistema integrado de datos y analítica
 
+> Tipo: documentación de arquitectura y configuración. Los servicios descritos son una
+> propuesta; este repositorio no incluye el `docker-compose.yml` ni el frontend de ejemplo.
+
 Este proyecto define un entorno de desarrollo integrado para crear aplicaciones web con una capa de datos y analítica moderna, utilizando:
 
 - PostgreSQL como base de datos relacional
