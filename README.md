@@ -1,104 +1,53 @@
 # Web Development
 
-Repositorio de aprendizaje, documentación y experimentos sobre desarrollo web, Kotlin,
-Android, análisis de datos y tecnologías móviles.
+Repositorio de aprendizaje con ejercicios, ejemplos Kotlin ejecutables, pruebas móviles
+y documentación técnica. Cada sección indica si contiene código ejecutable o material
+de referencia.
 
-## Índice
+## Ejercicios
 
-- [Documentación](#documentación)
-- [Ejemplos de Kotlin](#ejemplos-de-kotlin)
-- [Pruebas móviles](#pruebas-móviles)
-- [Ejecución rápida](#ejecución-rápida)
-- [Requisitos](#requisitos)
-- [Estado del repositorio](#estado-del-repositorio)
+- [Kotlin para principiantes](./kotlin/beginner/README.md): pequeños programas de consola.
+- [Kotlin Essential Training](./kotlin/kotlin-essential-training/README.md): lecciones progresivas.
+- [Kotlin Koans](./kotlin/kotlin-essential-training/02-Kotlin%20Koans/README.md): ejercicios guiados por pruebas.
 
-## Contenido por carpeta
+Los Koans incluyen pruebas que fallan intencionalmente hasta que se completan los ejercicios.
 
-| Carpeta | Contenido |
-| --- | --- |
-| [docs/languages](./docs/languages/README.md) | Kotlin, TypeScript, Rust, Go y tendencias emergentes. |
-| [docs/frameworks](./docs/frameworks/README.md) | Flutter, Tokio, Gin, Laravel, Spring, Android Studio y Cordova. |
-| [kotlin](./kotlin/README.md) | Ejercicios, cursos, aplicaciones de consola y análisis de datos en Kotlin. |
-| [testing/hyperos](./testing/hyperos/README.md) | Smoke tests para Android nativo y Cordova en dispositivos HyperOS. |
-| [configuration](./configuration/Readme%20.md) | Ideas y configuración de un ecosistema integrado de datos y analítica. |
+## Proyectos ejecutables y ejemplos de código
 
-## Documentación
+- [Servidor Ktor](./kotlin/basic_example/README.md): aplicación Gradle que inicia un servidor local.
+- [Análisis de datos en Kotlin](./kotlin/kotlin-for-data-analysis/README.md): ejemplo con DataFrame, Kandy y Ktor.
+- [Pruebas móviles](./testing/README.md): smoke tests Android nativo y Cordova.
+- [Ejemplo de gestión de estudiantes](./kotlin/test-kotlin/README.md): archivo Kotlin ejecutable desde un IDE; no es un build Gradle independiente.
 
-- [Lenguajes y tecnologías emergentes](./docs/languages/README.md)
-- [Frameworks y runtimes](./docs/frameworks/README.md)
-- [Guía de Android Studio](./docs/frameworks/android-studio.md)
-- [Guía de Cordova](./docs/frameworks/cordova.md)
-- [Configuración de Linux](./docs/frameworks/linux.md)
+Los programas de consola para principiantes están listados en [kotlin/beginner](./kotlin/beginner/README.md).
 
-## Ejemplos de Kotlin
+## Documentación y propuestas
 
-La carpeta [kotlin](./kotlin/README.md) contiene los siguientes ejemplos:
+- [Documentación técnica](./docs/README.md): lenguajes, frameworks y guías de configuración.
+- [Configuración y arquitectura de datos](./configuration/README.md): guía de referencia, no una aplicación incluida.
+- [Propuesta Open Source Physics](./kotlin/opensourcephysics/README.md): diseño de migración, no una app implementada.
 
-| Proyecto | Propósito |
-| --- | --- |
-| [basic_example](./kotlin/basic_example/Readme.md) | Servidor web básico con Gradle y Ktor. |
-| [kotlin-essential-training](./kotlin/kotlin-essential-training/Readme.md) | Ejercicios por temas: variables, funciones, colecciones, clases e interfaces. |
-| [02-Kotlin Koans](./kotlin/kotlin-essential-training/02-Kotlin%20Koans/README.md) | Ejercicios prácticos organizados por conceptos. |
-| [quiz-ciencias](./kotlin/beginner/quiz-ciencias/Readme.md) | Quiz de física ejecutado desde consola. |
-| [sheldon-rock-paper-scissors](./kotlin/beginner/sheldon-rock-paper-scissors/) | Piedra, papel o tijera. |
-| [sistema-registro](./kotlin/beginner/sistema-registro/) | Ejemplo básico de registro de datos. |
-| [kotlin-for-data-analysis](./kotlin/kotlin-for-data-analysis/Readme.md) | Pipeline con DataFrame, Kandy, Ktor, Exposed y coroutines. |
-| [opensourcephysics](./kotlin/opensourcephysics/Readme.md) | Diseño para migrar simulaciones físicas a Android con Compose. |
-| [test-kotlin](./kotlin/test-kotlin/Readme.md) | Proyecto Kotlin mínimo para pruebas. |
+## Ejecutar ejemplos
 
-## Pruebas móviles
-
-- [Android smoke test](./testing/hyperos/android-smoke/README.md): compila, instala y abre
-  una aplicación Android mínima.
-- [Cordova smoke test](./testing/hyperos/cordova-smoke/README.md): genera y ejecuta una
-  aplicación híbrida con Apache Cordova.
-
-Consulta también [las instrucciones específicas para HyperOS](./testing/hyperos/README.md).
-
-## Ejecución rápida
-
-Ejecuta los proyectos desde Windows usando los scripts incluidos:
+Requieren un JDK compatible. Desde PowerShell, ejecuta cada ejemplo desde su carpeta:
 
 ```powershell
-# Ejemplo básico con Ktor
-cd kotlin\basic_example
+# Servidor Ktor
+Set-Location kotlin\basic_example
 .\gradlew.bat run
-
-# Análisis de datos
-cd ..\kotlin-for-data-analysis
-.\gradlew.bat run
-
-# Android smoke test
-cd ..\..\testing\hyperos\android-smoke
-gradle test
-gradle assembleDebug
-
-# Cordova smoke test
-cd ..\cordova-smoke
-npm install
-npx cordova build android
 ```
 
-Los proyectos bajo `kotlin/kotlin-essential-training` contienen módulos independientes.
-Abre la carpeta correspondiente en IntelliJ IDEA o ejecuta su script Gradle cuando esté disponible.
+```powershell
+# Quiz de ciencias
+Set-Location kotlin\beginner\quiz-ciencias
+.\gradlew.bat run
+```
 
-## Requisitos
+```powershell
+# Juego de consola
+Set-Location kotlin\beginner\sheldon-rock-paper-scissors
+.\gradlew.bat run
+```
 
-- **Kotlin y Android:** JDK 11 o superior, Android Studio y Android SDK.
-- **Ejemplos Gradle:** Gradle Wrapper incluido en la mayoría de proyectos.
-- **Cordova:** Node.js, npm y el SDK de Android.
-- **Dispositivos físicos:** `adb` disponible en `PATH` y depuración USB autorizada.
-
-Consulta [la guía de configuración de Android Studio](./docs/frameworks/android-studio.md)
-para Android y [la guía de Linux](./docs/frameworks/linux.md) para herramientas adicionales.
-
-## Estado del repositorio
-
-Este repositorio combina material educativo, proyectos ejecutables y notas de arquitectura.
-No todos los proyectos tienen el mismo nivel de preparación:
-
-- Los directorios `kotlin/beginner` y `kotlin/kotlin-essential-training` sirven para práctica.
-- `kotlin/kotlin-for-data-analysis` es el ejemplo más amplio de procesamiento de datos.
-- `testing/hyperos` contiene smoke tests de compatibilidad, no una suite completa.
-- Las carpetas `docs` son referencias técnicas y no módulos ejecutables.
-
+Para requisitos y comandos de compilación de Android o Cordova, consulta
+[las instrucciones de pruebas móviles](./testing/hyperos/README.md).
