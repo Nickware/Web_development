@@ -4,6 +4,13 @@ Esta guía propone proyectos cuyo comportamiento se pueda ejecutar, observar y r
 Los resultados esperados que siguen describen el contrato del código o los datos de muestra;
 no sustituyen el registro de una ejecución real.
 
+## Entorno de ejecución
+
+Aunque el equipo anfitrión use Windows, ejecuta los comandos de esta guía desde la terminal
+Bash del entorno Linux de desarrollo. El repositorio debe estar accesible allí y el JDK debe
+estar instalado en ese entorno. Usa las rutas Linux y los Gradle Wrappers `./gradlew`; no
+ejecutes `gradlew.bat` desde PowerShell para estas demos.
+
 ## Qué hace demostrable un proyecto
 
 Antes de presentarlo como completo, documenta:
@@ -30,20 +37,21 @@ cuando sean necesarios, ofrece un modo local con fixtures deterministas.
 **Caso de uso:** demostrar cómo iniciar un servicio y comprobar desde un cliente que responde.
 El código actual escucha en el puerto `9590` y responde a `GET /`.
 
-Desde `kotlin/basic_example`:
+Desde la raíz del repositorio:
 
-```powershell
-.\gradlew.bat run
+```bash
+cd kotlin/basic_example
+./gradlew run
 ```
 
 En otra terminal, consulta la ruta:
 
-```powershell
-curl.exe -i http://localhost:9590/
+```bash
+curl -i http://localhost:9590/
 ```
 
 **Resultado esperado según el código:** estado HTTP `200` y cuerpo `¡Ktorx funciona! 🌐`.
-Para documentar una ejecución real, registra el resultado que devolvió `curl.exe` y agrega
+Para documentar una ejecución real, registra el resultado que devolvió `curl` y agrega
 una prueba HTTP automatizada que verifique el estado y el cuerpo.
 
 **Prioridad:** alta. Es una demo pequeña, rápida y no requiere base de datos ni credenciales.

@@ -9,6 +9,8 @@ Esta sección reúne material de referencia; sus carpetas no son aplicaciones ej
 
 ## Guías
 
+- [Recomendaciones para proyectos demostrables](./demonstrable-projects.md): casos de uso,
+  resultados esperados y cómo registrar ejecuciones reales.
 - [Android Studio](./frameworks/android-studio.md)
 - [Apache Cordova](./frameworks/cordova.md)
 - [Linux](./frameworks/linux.md)
