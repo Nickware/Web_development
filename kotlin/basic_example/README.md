@@ -1,4 +1,14 @@
-# Ejemplo básico en kotlin
+# Servidor de ejemplo con Kotlin y Ktor
+
+> Tipo: aplicación ejecutable con Gradle.
+
+Desde esta carpeta, inicia el servidor con:
+
+```powershell
+.\gradlew.bat run
+```
+
+Requiere JDK 21. El servidor escucha en el puerto `9590`.
 
 ## Estructura de archivos
 
