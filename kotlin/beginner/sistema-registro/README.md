@@ -1,5 +1,8 @@
 # Sistema de Asistencia a Eventos Académicos con QR
 
+> Tipo: ejemplo Kotlin para ejecutar desde un IDE. El proyecto Gradle compila el código,
+> pero no configura una tarea `run`.
+
 Un sistema completo de registro y control de asistencia para eventos académicos desarrollado en Kotlin. La aplicación permite el registro de participantes mediante formularios validados y el control de asistencia a través de códigos QR, diseñado específicamente para instituciones educativas, conferencias, seminarios y eventos académicos.
 
 ##  Tabla de Contenidos
@@ -15,9 +18,6 @@ Un sistema completo de registro y control de asistencia para eventos académicos
 - [Validaciones de Formulario](#-validaciones-de-formulario)
 - [Sistema de Códigos QR](#-sistema-de-códigos-qr)
 - [Reportes y Estadísticas](#-reportes-y-estadísticas)
-- [Personalización](#-personalización)
-- [Expansiones Futuras](#-expansiones-futuras)
-- [Contribuir](#-contribuir)
 
 ##  Descripción del Proyecto
 

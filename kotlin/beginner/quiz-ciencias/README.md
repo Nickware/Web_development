@@ -1,5 +1,9 @@
 #  Quiz de Ciencias Físicas
 
+> Tipo: aplicación de consola ejecutable con Gradle.
+
+Desde esta carpeta, ejecuta `.\gradlew.bat run` en Windows o `./gradlew run` en macOS/Linux.
+
 Un sistema de preguntas y respuestas desarrollado en Kotlin para aprender conceptos fundamentales de física de manera interactiva. Perfecto para estudiantes principiantes que quieren practicar programación mientras refuerzan conocimientos científicos.
 
 ##  Tabla de Contenidos

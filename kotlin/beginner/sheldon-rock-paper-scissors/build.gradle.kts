@@ -12,5 +12,5 @@ dependencies {
 }
 
 application {
-    mainClass.set("SheldonGameKt")
+    mainClass.set("MainKt")
 }
