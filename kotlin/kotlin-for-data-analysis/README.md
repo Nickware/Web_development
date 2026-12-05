@@ -1,5 +1,9 @@
 # Proyecto móvil orientado a ciencia de datos e ingeniería de datos con Kotlin
 
+> Tipo: aplicación JVM ejecutable con Gradle.
+
+Desde esta carpeta, ejecuta `.\gradlew.bat run` en Windows o `./gradlew run` en macOS/Linux.
+
 ## Ventajas de usar Kotlin en un proyecto móvil de ciencia de datos
 
 - **Desarrollo móvil robusto:** Kotlin es el lenguaje recomendado oficialmente por Google para el desarrollo de aplicaciones Android y se integra perfectamente con el ecosistema móvil, permitiendo crear aplicaciones robustas y eficientes [blog.jetbrains](https://blog.jetbrains.com/education/2022/12/07/hour-of-code-top-5-kotlin-projects/).
