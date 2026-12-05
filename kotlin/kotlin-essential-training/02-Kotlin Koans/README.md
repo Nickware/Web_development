@@ -2,6 +2,9 @@
 
 # kotlin-koans-edu
 
+> Tipo: ejercicios educativos, no una aplicación de producción. Cada tarea tiene pruebas que
+> fallan hasta que se completa.
+
 Kotlin Koans are a series of exercises to get you familiar with the Kotlin Syntax.
 Each exercise is created as a failing unit test and your job is to make it pass.
 You can work with Kotlin Koans in one of the following ways:

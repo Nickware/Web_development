@@ -1,6 +1,16 @@
 # Kotlin Essential Training
 
+> Tipo: ejercicios y material de curso, no una aplicación única.
+
 Kotlin Essential Training: Functions, Collections, and I/O es un curso práctico de LinkedIn Learning diseñado para principiantes que quieren dominar conceptos fundamentales de Kotlin mediante la creación de programas de línea de comandos.
+
+## Contenido del repositorio
+
+- Las carpetas numeradas (`01-HolaMundo`, `03-variables` a `36-clases`) contienen ejercicios por tema.
+- [02-Kotlin Koans](./02-Kotlin%20Koans/README.md) es un conjunto separado de ejercicios guiados por pruebas.
+
+Abre un ejercicio individual en IntelliJ IDEA o Android Studio para trabajar con él. Los Koans
+incluyen pruebas deliberadamente fallidas hasta completar las tareas.
 
 ## Detalles del curso
 - **Instructor:** Nate Ebel, autor de *Mastering Kotlin*.
