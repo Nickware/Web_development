@@ -1,3 +1,0 @@
-/tmp/Web_development/kotlin/kotlin-essential-training/02-Kotlin Koans/Conventions/For loop/src/Task.kt
-/tmp/Web_development/kotlin/kotlin-essential-training/02-Kotlin Koans/Conventions/For loop/src/MyDate.kt
-/tmp/Web_development/kotlin/kotlin-essential-training/02-Kotlin Koans/Conventions/For loop/src/DateUtil.kt
