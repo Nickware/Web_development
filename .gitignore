@@ -1,0 +1,64 @@
+# Gradle
+.gradle/
+**/.gradle/
+build/
+**/build/
+gradle-app.setting
+
+# Keep Gradle wrapper jars and scripts
+!**/gradle/wrapper/gradle-wrapper.jar
+!**/gradle/wrapper/gradle-wrapper.properties
+!**/gradlew
+!**/gradlew.bat
+
+# Kotlin and Java compilation
+*.class
+*.jar
+*.war
+*.ear
+*.kotlin_module
+.kotlin/
+**/.kotlin/
+out/
+**/out/
+bin/
+**/bin/
+
+# IntelliJ IDEA
+.idea/
+**/.idea/
+*.iml
+*.ipr
+*.iws
+
+# Android Studio and Android SDK build output
+captures/
+**/captures/
+.externalNativeBuild/
+**/.externalNativeBuild/
+.cxx/
+**/.cxx/
+local.properties
+*.apk
+*.ap_
+*.aab
+
+# Node.js and Cordova
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+platforms/
+**/platforms/
+plugins/
+**/plugins/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
